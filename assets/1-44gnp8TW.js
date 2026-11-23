@@ -1,0 +1,1 @@
+var e=`/assets/1-Bh1XIdLk.WEBP`;export{e as t};

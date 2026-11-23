@@ -1,0 +1,1 @@
+var e=`/assets/logo-D8rRDZVI.png`;export{e as t};

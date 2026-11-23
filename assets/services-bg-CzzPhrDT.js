@@ -1,0 +1,1 @@
+var e=`/assets/services-bg--umohj6C.jpg`;export{e as t};
